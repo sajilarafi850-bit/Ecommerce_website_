@@ -9,7 +9,7 @@ This project was developed as part of an internship task focused on converting a
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * React 18
 * TypeScript
@@ -38,7 +38,7 @@ This project was developed as part of an internship task focused on converting a
 * Grid-based responsive layout
 
   
-### ⚡ UI/UX Highlights
+### UI/UX Highlights
 
 * Component-based architecture
 * Reusable design system
